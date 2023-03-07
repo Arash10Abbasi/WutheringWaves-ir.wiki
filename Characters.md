@@ -257,7 +257,7 @@
       <td>
         <p align="center">
           <img
-            src="https://upload-os-bbs.mihoyo.com/game_record/genshin/equip/UI_EquipIcon_Catalyst_Ayus.png"
+            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/54fc8ed22ab3914b8d0d5.png"
           />
         </p>
       </td>
