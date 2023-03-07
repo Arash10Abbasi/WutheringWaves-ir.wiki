@@ -18,7 +18,8 @@
       <td>
         <p align="center">
           <img
-            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/head-active.ee239036.png"
+            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/rw1.736e7979.png"
+            width="300" height="300"
           />
         </p>
       </td>
@@ -134,7 +135,8 @@
       <td>
         <p align="center">
           <img
-            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/head3.a0959c9f.png"
+            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/rw3.22ccf032.png"
+            width="300" height="300"
           />
         </p>
       </td>
@@ -250,7 +252,9 @@
       <td>
         <p align="center">
           <img
-            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/head2.91528759.png"
+            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/rw2.bbadd72d.png
+"
+            width="300" height="300"
           />
         </p>
       </td>
