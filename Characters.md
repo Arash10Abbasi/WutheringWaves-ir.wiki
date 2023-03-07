@@ -275,7 +275,7 @@
               <img
                 src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/camp2-active.86837ac0.png"
                 ,
-                height="18"
+                height="2"
               />
             </td>
           </tr>
