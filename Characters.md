@@ -1,6 +1,6 @@
 <h1 align="center">WutheringWaves Characters</h1>
 <h3 align="center">
-  🕒 Updated at <u>Mar 22, 2023 13:22 +0700</u> (🤖automated)
+  🕒 Updated at <u>Mar 2, 2023 13:22 +0700</u> (🤖automated)
 </h3>
 <br />
 
