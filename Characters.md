@@ -256,8 +256,8 @@ But if there is someone in danger, Bailian never sits back and ignores it.
   <br />
   <table>
     <tr>
-      <th><h3 align="center">Bailian</h3></th>
       <th><h3 align="center">Pain was NOt the orginal intend of the cold</h3></th>
+      <th><h3 align="center">Bailian</h3></th>
     </tr>
     <tr>
       <td>
@@ -280,11 +280,10 @@ But if there is someone in danger, Bailian never sits back and ignores it.
       <td>
         <table>
           <tr>
-            <td>★★★★★</td>
             <td>Rarity</td>
+            <td>★★★★★</td>
           </tr>
           <tr>
-            <td>Element</td>
             <td>
               <img
                 src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/camp2-active.86837ac0.png"
@@ -292,18 +291,19 @@ But if there is someone in danger, Bailian never sits back and ignores it.
                 height="18"
               />
             </td>
+            <td>Element</td>
           </tr>
           <tr>
-            <td>Level</td>
             <td>90</td>
+            <td>Level</td>
           </tr>
           <tr>
-            <td>Friendship</td>
             <td>10</td>
+            <td>Friendship</td>
           </tr>
           <tr>
-            <td>Constellation</td>
             <td>0</td>
+            <td>Constellation</td>
           </tr>
           <tr>
             <td>
@@ -340,27 +340,27 @@ But if there is someone in danger, Bailian never sits back and ignores it.
           </tr>
           <tr>
             <td>Outfits</td>
-            <td></td>
+            <td>-</td>
           </tr>
         </table>
       </td>
       <td valign="top">
         <table>
           <tr>
-            <td>Name</td>
             <td>Pain was NOt the orginal intend of the cold</td>
+            <td>Name</td>
           </tr>
           <tr>
-            <td>Rarity</td>
             <td>★★★★★</td>
+            <td>Rarity</td>
           </tr>
           <tr>
-            <td>Level</td>
             <td>90</td>
+            <td>Level</td>
           </tr>
           <tr>
-            <td>Refinement</td>
             <td>1</td>
+            <td>Refinement</td>
           </tr>
         </table>
       </td>
