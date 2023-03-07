@@ -307,9 +307,6 @@ But if there is someone in danger, Bailian never sits back and ignores it.
           </tr>
           <tr>
             <td>
-              Artifacts<br />1 x Gilded Dreams<br />4 x Deepwood Memories<br />
-            </td>
-            <td>
               <img
                 src="https://upload-os-bbs.mihoyo.com/game_record/genshin/equip/UI_RelicIcon_15026_4.png"
                 ,
@@ -337,6 +334,9 @@ But if there is someone in danger, Bailian never sits back and ignores it.
               />
               Laurel Coronet<br />
             </td>
+            <td>
+              Artifacts<br />1 x Gilded Dreams<br />4 x Deepwood Memories<br />
+            </td>
           </tr>
           <tr>
             <td>Outfits</td>
@@ -351,8 +351,8 @@ But if there is someone in danger, Bailian never sits back and ignores it.
             <td>Name</td>
           </tr>
           <tr>
-            <td>★★★★★</td>
             <td>Rarity</td>
+            <td>★★★★★</td>
           </tr>
           <tr>
             <td>90</td>
