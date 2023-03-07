@@ -1,10 +1,10 @@
 <h1 align="center">کاراکتر های ودرینگ ویوز</h1>
 <h3 align="center">
-  🕒 Updated at <u>Mar 2, 2023 13:22 +0700</u> (🤖automated)
+  🕒 اپدیت شد در <u>مارس ۲، ۲۰۲۳ ۱۳:۳۸ +۰۳۳۰</u> (🤖اتوماتیک شده)
 </h3>
 <br />
 
-_Note: Many of these commands can be configured in the Input tab of the settings menu._
+_نوت: این صفحه در حال اپدیت شدن هست، ممکن هست مقدار بعضی از جداول درست نباشه_
 ---
 
   لیست کاراکتر ها
@@ -42,7 +42,7 @@ However, when faced with protecting the things she dears most, Yangyang will not
       <td>
         <table>
           <tr>
-            <td>★★★★★</td>
+            <td>★★★</td>
             <td>کمیاب بودن</td>
           </tr>
           <tr>
@@ -56,15 +56,15 @@ However, when faced with protecting the things she dears most, Yangyang will not
             </td>
           </tr>
           <tr>
-            <td>90</td>
+            <td>۹۰</td>
             <td>لول</td>
           </tr>
           <tr>
-            <td>10</td>
+            <td>۷۰</td>
             <td>دوستی</td>
           </tr>
           <tr>
-            <td>0</td>
+            <td>۰</td>
             <td>صورت فلکی</td>
           </tr>
           <tr>
@@ -74,55 +74,55 @@ However, when faced with protecting the things she dears most, Yangyang will not
                 ,
                 height="18"
               />
-              Dreaming Steelbloom<br /><img
+              ن-ا-ن<br /><img
                 src="https://upload-os-bbs.mihoyo.com/game_record/genshin/equip/UI_RelicIcon_15025_2.png"
                 ,
                 height="18"
               />
-              Scholar of Vines<br /><img
+              ن-ا-ن<br /><img
                 src="https://upload-os-bbs.mihoyo.com/game_record/genshin/equip/UI_RelicIcon_15025_5.png"
                 ,
                 height="18"
               />
-              A Time of Insight<br /><img
+              ن-ا-ن<br /><img
                 src="https://upload-os-bbs.mihoyo.com/game_record/genshin/equip/UI_RelicIcon_15025_1.png"
                 ,
                 height="18"
               />
-              Lamp of the Lost<br /><img
+              ن-ا-ن<br /><img
                 src="https://upload-os-bbs.mihoyo.com/game_record/genshin/equip/UI_RelicIcon_15025_3.png"
                 ,
                 height="18"
               />
-              Laurel Coronet<br />
+              ن-ا-ن<br />
             </td>
             <td>
-              Artifacts<br />1 x Gilded Dreams<br />4 x Deepwood Memories<br />
+              ارتیفکت<br />1 x Gilded Dreams<br />4 x Deepwood Memories<br />
             </td>
           </tr>
           <tr>
             <td>-</td>
-            <td>Outfits</td>
+            <td>لباس</td>
           </tr>
         </table>
       </td>
       <td valign="top">
         <table>
           <tr>
-            <td>The Wind followed behid my Ears</td>
-            <td>Name</td>
+            <td>باد پشت گوش هام دنبالم میکنه</td>
+            <td>اسم</td>
           </tr>
           <tr>
             <td>★★★★★</td>
-            <td>Rarity</td>
+            <td>کمیاب بودن</td>
           </tr>
           <tr>
-            <td>90</td>
-            <td>Level</td>
+            <td>۹۰</td>
+            <td>لول</td>
           </tr>
           <tr>
-            <td>1</td>
-            <td>Refinement</td>
+            <td>۱</td>
+            <td>اصلاح</td>
           </tr>
         </table>
       </td>
