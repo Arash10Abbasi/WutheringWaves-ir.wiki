@@ -252,8 +252,7 @@
       <td>
         <p align="center">
           <img
-            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/rw2.bbadd72d.png
-"
+            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/rw2.bbadd72d.png"
             width="300" height="300"
           />
         </p>
