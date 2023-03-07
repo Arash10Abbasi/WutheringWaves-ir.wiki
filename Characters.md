@@ -1,4 +1,4 @@
-<h1 align="center">WutheringWaves Characters</h1>
+<h1 align="center">کاراکتر های ودرینگ ویوز</h1>
 <h3 align="center">
   🕒 Updated at <u>Mar 2, 2023 13:22 +0700</u> (🤖automated)
 </h3>
@@ -7,10 +7,10 @@
 _Note: Many of these commands can be configured in the Input tab of the settings menu._
 ---
 
-  List of Characters
+  لیست کاراکتر ها
 
 <details open>
-  <summary><b>Yang Yang</b></summary>
+  <summary><b>یانگ یانگ</b></summary>
 A member of the Midnight Rangers, a young girl as gentle as breeze, capable of calming those around her.
 Rather than making herself stand out, she prefers to accompany at others' side quietly.
 Only offering necessary comfort whenever she senses the person's needs.
@@ -18,8 +18,8 @@ However, when faced with protecting the things she dears most, Yangyang will not
   <br />
   <table>
     <tr>
-      <th><h3 align="center">The Wind followed behid my Ears</h3></th>
-      <th><h3 align="center">Yang Yang</h3></th>
+      <th><h3 align="center">باد پشت گوش های من دنبالم میکنه</h3></th>
+      <th><h3 align="center">یانگ یانگ</h3></th>
     </tr>
     <tr>
       <td>
@@ -43,7 +43,7 @@ However, when faced with protecting the things she dears most, Yangyang will not
         <table>
           <tr>
             <td>★★★★★</td>
-            <td>Rarity</td>
+            <td>کمیاب بودن</td>
           </tr>
           <tr>
             <td>
@@ -52,20 +52,20 @@ However, when faced with protecting the things she dears most, Yangyang will not
                 ,
                 height="18"
               />
-            <td>Element</td>
+            <td>عنصر</td>
             </td>
           </tr>
           <tr>
             <td>90</td>
-            <td>Level</td>
+            <td>لول</td>
           </tr>
           <tr>
             <td>10</td>
-            <td>Friendship</td>
+            <td>دوستی</td>
           </tr>
           <tr>
             <td>0</td>
-            <td>Constellation</td>
+            <td>صورت فلکی</td>
           </tr>
           <tr>
             <td>
@@ -131,7 +131,7 @@ However, when faced with protecting the things she dears most, Yangyang will not
 </details>
 
 <details open>
-  <summary><b>Shika</b></summary>
+  <summary><b>شیکا</b></summary>
 A member of the Ministry of Development, self-proclaimed "Ally of Justice", Chixia is always seen vibrant and full of energy, soaring through the streets of Tiancheng.
 Able to turn her passion into bullets, she has unlimited enthusiasm, just like her ammunition.
 Wherever there is people in need, you can always find Chixia.
@@ -139,7 +139,7 @@ Wherever there is people in need, you can always find Chixia.
   <table>
     <tr>
       <th><h3 align="center">Another Day, Another Heroic Me</h3></th>
-      <th><h3 align="center">Shika</h3></th>
+      <th><h3 align="center">شیکا</h3></th>
     </tr>
     <tr>
       <td>
