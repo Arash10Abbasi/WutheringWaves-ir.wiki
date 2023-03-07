@@ -8,6 +8,10 @@
 
 <details open>
   <summary><b>Yang Yang</b></summary>
+A member of the Midnight Rangers, a young girl as gentle as breeze, capable of calming those around her.
+Rather than making herself stand out, she prefers to accompany at others' side quietly.
+Only offering necessary comfort whenever she senses the person's needs.
+However, when faced with protecting the things she dears most, Yangyang will not hesitate to convert her gentleness into blades.
   <br />
   <table>
     <tr>
@@ -125,6 +129,9 @@
 
 <details open>
   <summary><b>Shika</b></summary>
+A member of the Ministry of Development, self-proclaimed "Ally of Justice", Chixia is always seen vibrant and full of energy, soaring through the streets of Tiancheng.
+Able to turn her passion into bullets, she has unlimited enthusiasm, just like her ammunition.
+Wherever there is people in need, you can always find Chixia.
   <br />
   <table>
     <tr>
@@ -242,6 +249,10 @@
 
 <details open>
   <summary><b>Bailian</b></summary>
+An archaeologist of the Huanglong Academy, used to exploring ruins on her own.
+Bailian worries about the unpredictability of emotions, resisting any possible changes and costs they may bring. Due to this, she sets boundaries of rationality for herself.
+She loathes getting into any kind of troubles, and insists on the rational principle of "Only Takes Responsibility for Herself".
+But if there is someone in danger, Bailian never sits back and ignores it.
   <br />
   <table>
     <tr>
