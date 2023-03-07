@@ -18,14 +18,14 @@
       <td>
         <p align="center">
           <img
-            src="https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nahida.png"
+            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/head-active.ee239036.png"
           />
         </p>
       </td>
       <td>
         <p align="center">
           <img
-            src="https://upload-os-bbs.mihoyo.com/game_record/genshin/equip/UI_EquipIcon_Catalyst_Ayus.png"
+            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/head-active.ee239036.png"
           />
         </p>
       </td>
@@ -134,14 +134,14 @@
       <td>
         <p align="center">
           <img
-            src="https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nahida.png"
+            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/head3.a0959c9f.png"
           />
         </p>
       </td>
       <td>
         <p align="center">
           <img
-            src="https://upload-os-bbs.mihoyo.com/game_record/genshin/equip/UI_EquipIcon_Catalyst_Ayus.png"
+            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/head3.a0959c9f.png"
           />
         </p>
       </td>
@@ -250,14 +250,14 @@
       <td>
         <p align="center">
           <img
-            src="https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nahida.png"
+            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/head2.91528759.png"
           />
         </p>
       </td>
       <td>
         <p align="center">
           <img
-            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/54fc8ed22ab3914b8d0d5.png"
+            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/head2.91528759.png"
           />
         </p>
       </td>
@@ -275,7 +275,7 @@
               <img
                 src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/camp2-active.86837ac0.png"
                 ,
-                height="2"
+                height="18"
               />
             </td>
           </tr>
