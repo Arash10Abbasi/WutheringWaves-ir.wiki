@@ -1,41 +1,30 @@
 <div dir='rtl'>
 
-# Welcome to the ☭ *OpenRA* project.
-Lorem Ipsum.
+# به ویکی فارسی وودرینگ ویوز خوش اومدی
 
-* **[[FAQ]]** - Frequently Asked Questions
-* [[Installation]]
-* [[HotKeys]]
-* [[Settings]]
-* [[Changelog]]
-  * [[Link|Text (text)]]
+* **[[سوالات متداول|FAQ]]** - لورم ایپسوم
+* [[نحوه نصب|Installation]] - نحوه نصب
+* [[کلیدهای پرکاربرد|HotKeys]] - کلیدهای پربازدید
+* [[تنظیمات|Settings]]
+* [[لاگ های بازی|Changelog]]
+  * [[لینک|Text (text)]]
 
-### Community Resources
+### منابع کامیونیتی
 
-* [Server Browser](https://openra.net/games/) - List of current OpenRA games
-* [Forums](https://forum.openra.net) - Bulletin Board
-## Guides
-* [[Playing the game]] - Learn the basics of gameplay
-* [[Making maps guide|Mapping]]  - Learn how to make maps with easy and advanced settings
+* [Server Browser](https://openra.net/games/) - ورم ایپسوم
+* [Forums](https://forum.openra.net) - ورم ایپسوم
 
-## Development Topics
+## تاپیک های توسعه
 
-* **[[Development Goals]]** - A description of our philosophy and long-term goals
-* **[[Contributing]]** - Detailed guide on how to contribute to the project
+* **[[دولاگ|Devlog]]** - ورم ایپسوم
+* **[[Contributing]]** - ورم ایپسوم
   * [[Reviewing]]
-* **[[Compiling]]** - How to set up your development environment
-* [[Branches and Releases]] - Source code organization and schedules
+* **[[Compiling]]** - ورم ایپسومورم ایپسومورم ایپسومورم ایپسومورم ایپسوم
+* [[Branches and Releases]] - ورم ایپسومورم ایپسوم
 
-### Architecture and Notes
+### اخبار
 
-* [[Hacking]] - Understand the organization of the source code and some architecture notes
-* [[World Coordinate System]] - Differences between map and world coordinates
-* **[[Traits]]** - Documentation of the available YAML rules
-  * [[Traits (playtest)]] - Documentation of the upcoming new YAML rules
-* **[[Map scripting]]** - How to write mission scripts in Lua
-  * [[Lua API]] and [[Lua API (playtest)]]
-* [[Veterancy]] - How the unit promotion system works
-
-### Other Topics
-
-* [[Reverse Engineering]] - Documentation on Westwood game files
+* [[Hacking]] - ورم ایپسوم
+* [[World Coordinate System]] - ورم ایپسوم
+* **[[Traits]]** - ورم ایپسوم
+  * [[Traits (playtest)]] - ورم ایپسوم
