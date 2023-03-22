@@ -11,7 +11,7 @@
 * ✦ **[[دو لاگ]]** - لاگ و اپدیت های توسعه دهندگان
   * ・ [[لاگ بتای اول|Developer's Notes   Resonators of First Encounter]]
   * ・ [[لاگ بتای دوم]]
-  * ・ [[دو نوت|https://github.com/Arash10Abbasi/WutheringWaves-ir/wiki/Developer's-Notes---Resonators-of-First-Encounter]]
+  * ・ [[دولوپر نوت|https://github.com/Arash10Abbasi/WutheringWaves-ir/wiki/Developer's-Notes---Resonators-of-First-Encounter]]
 * ✦ **[[مشارکت های ویکی]]** 
 * ✦ **[[شخصیت ها|Characters]]** - شخصیت های معرفی شده
   * ・ [[یانگ یانگ|YangYang]]
