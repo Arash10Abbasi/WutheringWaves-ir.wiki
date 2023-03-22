@@ -19,4 +19,5 @@
 و یه قدرت دیگه داره که باد ها شبیه پر هستن و به صورت تیغه به دشمن میخورن و دشمن رو نابود میکنن
 
 ## ویکی پیشنهادی
-* [[شیکا|Shika]]
+
+![](https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/head3.a0959c9f.png) * [[شیکا|Shika]]
