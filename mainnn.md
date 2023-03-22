@@ -1,3 +1,5 @@
+<div dir='rtl'>
+
 # Welcome to the ☭ *OpenRA* project.
 Lorem Ipsum.
 
