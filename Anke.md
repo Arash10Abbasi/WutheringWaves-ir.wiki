@@ -24,6 +24,9 @@
 ![](https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/head2.91528759.png) * [[بیلیان|Bailian]]
 
 ## رفرنس
+
 1. Anthropocene احتمالن اسم کهکشان
 2. Cosmos (lit. کیهان) اسم گوسفند سیاه
 3. Cloudy (lit. ابری) اسم گوسفند سفید
+
+> کوت
