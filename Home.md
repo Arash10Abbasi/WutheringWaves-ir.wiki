@@ -1,1 +1,3 @@
-Welcome to the WutheringWaves-page wiki!
+<div dir='rtl'>
+
+به ویکی فارسی وودرینگ ویوز خوش اومدی
