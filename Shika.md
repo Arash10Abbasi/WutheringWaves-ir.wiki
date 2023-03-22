@@ -10,11 +10,8 @@
 توانایی[1] این شخصیت به عنوان [[Set Ablaze]] هست. هنگام شارژ شدن این ابیلیتی، گرمایی (منظور دمیج ناشی از ضربه) تولید شده به سمت گان دوتایی این شخصیت هدایت میشه و توفان بی پایانی از آتش قدرتمند به راه میفته
 
 ## ویکی پیشنهادی
- <p align="center">
-          <img
-            src="https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/head-active.ee239036.png"
-          />
-        </p> * [[یانگ یانگ|YangYang]]
+
+![](https://github.com/Arash10Abbasi/WutheringWaves-ir/blob/main/Images/head-active.ee239036.png) * [[یانگ یانگ|YangYang]]
 
 ## رفرنس
 1. Abillity
