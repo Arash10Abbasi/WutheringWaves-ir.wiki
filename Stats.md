@@ -1,3 +1,5 @@
+<div dir='rtl'>
+
 <h1 align="center">WutheringWaves Stats</h1>
 <h3 align="center">
   🕒 Updated at <u>Jan 22, 2023 13:22 +0700</u> (🤖automated)
