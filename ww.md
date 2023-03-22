@@ -8,7 +8,7 @@
   * [[دو نوت|https://github.com/Arash10Abbasi/WutheringWaves-ir/wiki/Developer's-Notes---Resonators-of-First-Encounter]]
 * **[[مشارکت های ویکی]]** 
 * **[[شخصیت ها|Characters]]** - شخصیت های معرفی شده
-  * [[یانگ یانگ|YangYang]]
+  * [[یانگ یانگ|یانگ یانگ]]
   * [[شیکا|Shika]]
   * [[بیلیان|Bailian]]
   * [[انکی|Anke]] - شخصیت انکی
@@ -16,7 +16,7 @@
 ## تاپیک های توسعه
 
 * **[[سوالات متداول|FAQ]]** - لورم ایپسوم
-  * [[س۱|cbtfaq]]
+  * [[س۱|س۱]]
   * [[س۲|ncbtfaq]]
 * [[نحوه نصب|Installation]] - نحوه نصب
 * [[کلیدهای پرکاربرد|HotKeys]] - کلیدهای پربازدید
