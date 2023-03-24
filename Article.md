@@ -13,11 +13,11 @@
   * ・ [[لاگ بتای دوم]]
   * ・ [[دولوپر نوت|https://github.com/Arash10Abbasi/WutheringWaves-ir/wiki/Developer's-Notes---Resonators-of-First-Encounter]]
 * ✦ **[[مشارکت های ویکی]]** 
-* ✦ **[[شخصیت ها|Characters]]** - شخصیت های معرفی شده
+* ✦ **[[شخصیت ها|Characters]]** - شخصیت ها
   * ・ [[یانگ یانگ|YangYang]]
-  * ・ [[شیکا|Shika]] - شخصیت شیکا
-  * ・ [[بیلیان|Bailian]] - شخصیت بیلیان
-  * ・ [[انکی|Anke]] - شخصیت انکی
+  * ・ [[شیکا|Shika]]
+  * ・ [[بیلیان|Bailian]]
+  * ・ [[انکی|Anke]]
 
 ## تاپیک های توسعه
 
